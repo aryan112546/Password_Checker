@@ -1,0 +1,19 @@
+SAMPLE TEST CASES
+
+Input: 123456
+Expected result: Very weak
+Reason: Common password warning.
+
+Input: hello
+Expected result: Weak
+Reason: Too short and lacks several character types.
+
+Input: Hello123
+Expected result: Medium
+Reason: At least 8 characters with uppercase, lowercase, and numbers.
+
+Input: River!Cloud2026
+Expected result: Strong
+Reason: Long password containing uppercase, lowercase, numbers, and a special character.
+
+Note: These are example test cases. Do not use real personal passwords during demonstrations.
